@@ -1,6 +1,6 @@
-# md2rich
+# Markdown Render
 
-`md2rich` is a small, browser-based utility that turns Markdown into formatted HTML and copies both rich-text and plain-text versions to the clipboard. It also provides a live preview, making it useful when moving Markdown content into email clients, document editors, and other rich-text applications.
+`Markdown Render` is a small, browser-based utility that turns Markdown into formatted HTML and copies both rich-text and plain-text versions to the clipboard. It also provides a live preview, making it useful when moving Markdown content into email clients, document editors, and other rich-text applications.
 
 ## Features
 
